@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editing With Muhammad Irfan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0b0b1a;color:#fff}
+
+    /* HERO */
+    .hero{height:100vh;position:relative;background:radial-gradient(circle at top,#0d0d2b,#000)}
+    .logo{position:absolute;top:20px;left:40px;font-size:32px;font-weight:600}
+    nav{position:absolute;top:20px;width:100%;display:flex;justify-content:center;gap:25px}
+    nav a{color:#aaa;text-decoration:none}
+    nav a:hover{color:#a855f7}
+
+    .hero-content{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center}
+    .glow{color:#a855f7;text-shadow:0 0 20px #a855f7}
+
+    /* SECTIONS */
+    section{padding:80px 40px}
+    h2{text-align:center;margin-bottom:40px}
+
+    /* PROJECTS */
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+    .card{border-radius:20px;overflow:hidden;cursor:pointer;position:relative}
+    video{width:100%;height:100%;object-fit:cover}
+    .overlay{position:absolute;bottom:0;width:100%;padding:10px;background:linear-gradient(transparent,black)}
+
+    /* SERVICES */
+    .services{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+    .service-box{background:#111;border-radius:15px;padding:20px;width:250px;text-align:center}
+
+    /* ABOUT */
+    .about{text-align:center;max-width:700px;margin:auto;color:#bbb}
+
+    /* CONTACT */
+    .contact{text-align:center}
+    .contact p{margin:10px}
+
+    /* BUTTON */
+    .btn{display:inline-block;margin-top:20px;padding:10px 20px;background:#a855f7;border-radius:25px;text-decoration:none;color:#fff}
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="logo">MI</div>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero-content">
+    <h1>Professional <span class="glow">Video Editor</span><br></h1>
+    <p>Reels • Shorts • Ads • YouTube Editing</p>
+    <a href="#projects" class="btn">View Work</a>
+  </div>
+</header>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <video src="project1.mp4" muted loop></video>
+      <div class="overlay">Capturing Changing Inventory Levels in Data Vault</div>
+    </div>
+    <div class="card">
+      <video src="project2.mp4" muted loop></video>
+      <div class="overlay">Introduction</div>
+    </div>
+    <div class="card">
+      <video src="project3.mp4" muted loop></video>
+      <div class="overlay">Dubai is not for everyone</div>
+    </div>
+    <div class="card">
+      <video src="project4.mp4" muted loop></video>
+      <div class="overlay">Economy Build</div>
+    </div>
+     <div class="card">
+      <video src="project5.mp4" muted loop></video>
+      <div class="overlay">How to Edit Video Iman Gadzhi Style?</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="service-box">Short Form Content Editing</div>
+    <div class="service-box">YouTube Video Editing</div>
+    <div class="service-box">Ads & Social Media Videos</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <p>I am a professional video editor in creating high-quality, engaging, and conversion-focused content for brands, creators, and businesses.
+
+With a strong understanding of modern editing styles, I transform raw footage into visually compelling videos that capture attention within seconds. Whether it's short-form content for social media or long-form YouTube videos, my goal is simple — to make your content stand out and drive results.
+
+I focus on storytelling, smooth transitions, clean visuals, and audience retention strategies that help grow your brand faster.
+        ✔ Short Form Content Editing (Reels, TikTok, YouTube Shorts)
+Engaging, fast-paced edits designed to stop the scroll and boost engagement.
+
+✔ YouTube Video Editing
+Professional long-form editing with storytelling, cuts, zooms, subtitles, and retention-focused techniques.
+
+✔ Social Media Ads Editing
+High-converting ad creatives optimized for performance and sales.
+
+✔ Motion Graphics & Effects
+Smooth animations, transitions, and modern visual effects to give your videos a premium look.
+
+✔ Color Grading & Sound Design
+Cinematic color correction and clean audio for a polished final output.
+✔ Fast Delivery & Reliable Communication  
+✔ Modern Editing Style (Trending & Clean)  
+✔ Client Satisfaction is My Priority  
+✔ Attention to Detail  
+✔ Unlimited Revisions Until You're Happy  </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email: editmirfan61@email.com</p>
+    <p>Phone: +923702478472</p>
+    <p>LinkedIn: https://www.linkedin.com/in/muhammad-irfan-77357735b?utm_source=share_via&utm_content=profile&utm_medium=member_android/</p>
+  </div>
+</section>
+
+<script>
+const videos=document.querySelectorAll('video');
+videos.forEach(v=>{
+  v.parentElement.addEventListener('mouseenter',()=>v.play());
+  v.parentElement.addEventListener('mouseleave',()=>{v.pause();v.currentTime=0});
+});
+</script>
+
+</body>
+</html>
